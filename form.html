@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form in html</title>
+</head>
+<body>
+
+    <h1> Student forms</h1>
+
+    <form action="" autocomplete="off"> <!--autocomplete is used to not showing any suggession-->
+        <fieldset>
+            <legend> Student form</legend> 
+
+            <label for="sn">Student name</label>
+            <input type="text" name="stuname" id="sn" placeholder="Enter the name"> <br> <br>
+
+             <label for="ph">Phone number</label>
+            <input type="text" name="stuph" id="ph" placeholder="Enter the phone number"> <br> <br>
+  
+            <label for="pass">Password</label>
+            <input type="password" name="stupass" id="pass" placeholder="Enter the password"> <br> <br>
+
+            <label for="age">Student age</label>
+            <input type="number" name="stuage" id="age" placeholder="Enter the age" > <br> <br>
+
+            <label for="emi">Student email</label>
+            <input type="email" name="stuemail" id="emi" placeholder="Enter the email"  value="gunalan@gmail.com" readonly> <br> <br>
+            
+
+            <!-- using checkbox type-->
+            <label for="">subject</label> <br><br>
+
+            <label for="sub1">HTML</label>
+            <input type="checkbox" name="HT" id="sub1" value="HTML">
+
+            <label for="sub2">CSS</label> 
+            <input type="checkbox" name="CS" id="sub2" value="CSS">
+
+            
+            <input type="checkbox" name="JS" id="sub3" value="JAVASCRIPT">
+            <label for="sub3">JAVASCRIPT</label> <br><br>
+
+            <!--using radio type-->
+            <label for="">Select the Gender</label><br> <br>
+
+            <label for="male">Male</label>
+            <input type="radio" name="gender" id="male" value="male">
+
+            <label for="female">Female</label>
+            <input type="radio" name="gender" id="female" value="female">
+
+            <label for="">others</label>
+            <input type="radio" name="gender" id="others" value="others"> <br> <br>
+
+             <!--using date type-->
+            <label for="dob">Date of birth</label>
+            <input type="date" name="studob" id="dob"> <br> <br>
+
+            <!--using address type and rows,cols-->
+            <label for="Add">Address</label> <br> <br>
+            <textarea name="Address" id="Add" rows="10" cols="20" placeholder="Enter the Address"></textarea> <br> <br>
+
+             <!--using select tag and option tag-->
+            <label for="">Select the course</label>
+
+            <select name="" id="">
+                <option value="java">Java full stack</option>
+                <option value="python">Python full stack</option>
+                <option value="mern">mern stack</option>
+            </select> <br> <br>
+
+             <!--using range type and min value,max value-->
+            <label for="">Expected salary</label>
+            <input type="range" name="salary" min="10000" max="15000">
+        
+            <button>Register</button>
+
+
+            
+
+            
+        </fieldset>
+    </form>
+    
+</body>
+</html>
