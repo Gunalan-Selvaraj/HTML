@@ -1,0 +1,30 @@
+
+
+nav{
+    /* tag name selector */
+    background-color:aqua;
+}
+
+
+/*id selector  */
+#logo{
+    color: rgb(241, 172, 22);
+}
+
+/* class name selector */
+.para{
+    background-color: burlywood;
+    color: black;
+}
+
+
+/* universal selector */
+*{
+    font-style: italic;
+}
+
+
+/* Group selector */
+h3,h4, #para2{
+    background-color: blueviolet;
+}

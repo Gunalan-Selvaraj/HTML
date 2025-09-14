@@ -1,0 +1,34 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}  
+
+.card{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+     align-items: center;
+     background-attachment: fixed;
+}
+#c1{
+    background-image: url(https://static1.cbrimages.com/wordpress/wp-content/uploads/2024/09/the-mcu-s-most-beloved-character-is-even-stronger-in-the-comics.jpg);
+    background-size: cover;
+}
+#c2{
+    background-image: url(https://www.intofilm.org/intofilm-production/scaledcropped/1096x548https%3A/s3-eu-west-1.amazonaws.com/images.cdn.filmclub.org/film__16570-thor--hi_res-4bd2df9e.jpg/film__16570-thor--hi_res-4bd2df9e.jpg);
+     background-size: cover
+}
+#c3{
+    background-image: url(https://wallpapers.com/images/featured/spiderman-pictures-8opf8q4smmpx644d.jpg);
+    background-size: cover;
+}
+#c4{
+    background-image: url(https://cf-images.us-east-1.prod.boltdns.net/v1/static/5359769168001/0a823cb0-01a9-4835-a348-c64187783ccb/d37cb96c-805c-4aa2-9f2f-e62d9eb814c7/1280x720/match/image.jpg);
+    background-size: cover;
+}
+
+
+h1{
+    color: white;
+}

@@ -1,0 +1,35 @@
+
+
+nav{
+    background-color:rgb(226, 173, 103);
+}
+
+.outer{
+    background-color: rgb(12, 11, 11) ;
+    height: 300px;
+    width: 500px;
+}
+
+.outer >.inner{
+    background-color: rgb(242, 247, 247);
+    height: 200px;
+    width: 300px;
+
+}
+
+.outer > h2{
+    color: white;
+}
+
+/* direct child selector */
+
+nav > #logo{
+    color: rgb(238, 117, 137);
+}
+
+/* descendent selector */
+
+.outer h1{
+    color: rgb(74, 247, 149);
+}
+

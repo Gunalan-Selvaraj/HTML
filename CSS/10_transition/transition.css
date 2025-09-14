@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#outer{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient( black,white,blue);
+}
+#inner{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(226, 105, 105);
+
+
+    /* transition-property: all; 
+    transition-duration: 2s;
+    transition-timing-function: linear;
+     transition-delay: 1s; */
+
+    transition: all 2s ease-in;
+}
+
+#outer>#inner:hover{
+    background-image: linear-gradient(red,rgb(218, 218, 99),red);
+    border-radius: 50%;
+}

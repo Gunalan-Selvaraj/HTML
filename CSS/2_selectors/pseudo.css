@@ -1,0 +1,78 @@
+header>button{
+    background-color: gray;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+header>button:hover{
+    background-color: green;
+    color: black;
+}
+
+header>button:active{
+    background-color: red;
+}
+
+
+header > ol >li:nth-child(4){
+    color: darkorange;
+}
+/* we also use 2n and 2n+1 */
+header > ol >li:nth-child(2n+1){ 
+    background-color: blue;
+}
+
+
+main>h1{
+    color: brown;
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-style: wavy;
+}
+main{
+    background-color: rgb(240, 178, 103);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-indent: 50px;
+}
+
+main>p::first-letter{
+    font-size: 20px;
+    color: rgb(248, 9, 9);
+    font-weight: bold;
+}
+
+main>p::first-line{
+    font-weight: bolder;
+}
+
+main>h1::after{
+    content: "***";
+    color: rgb(216, 24, 24);
+}
+
+main>h1::before{
+    content: "###";
+    color: rgb(233, 9, 9);
+}
+
+main > p::selection{
+    background-color: green;
+}
+
+main > ul > li::marker{
+      color: blue;
+}
+
+main > ul > li:nth-child(2n)::marker{
+    color: rgb(255, 5, 5);
+}
+input[type="text"]{
+    background-color: blue;
+}
+
+
+
+
+
+
